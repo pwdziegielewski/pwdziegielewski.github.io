@@ -13,7 +13,7 @@ schedule:
     date: Feb 5
     topic: Introduction to Data Science
     description: Overview of the data science workflow and key concepts.
-    materials:
+    materials: Opis będzie
       - name: Syllabus
         url: /assets/pdf/example_pdf.pdf
       - name: Slides
