@@ -1,4 +1,0 @@
-User-agent: *
-Disallow:
-
-Sitemap: https://pwdziegielewski.com.pl/sitemap.xml
