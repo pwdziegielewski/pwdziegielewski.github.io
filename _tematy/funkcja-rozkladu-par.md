@@ -4,7 +4,7 @@ tytul_en: Pair distribution function and structure analysis
 kurs: metody-obliczeniowe
 kolejnosc: 3
 animacja: rozklad-par
-published: true
+published: false
 pliki: []
 tekst_pl: |-
   Funkcja g(r) mówi, ile razy częściej niż w gazie spotyka się sąsiada w odległości r. W krysztale daje ostre piki, po jednym na każdą powłokę sąsiadów.

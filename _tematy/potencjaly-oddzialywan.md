@@ -4,7 +4,7 @@ tytul_en: Interaction potentials and boundary conditions
 kurs: metody-obliczeniowe
 kolejnosc: 1
 animacja: lennard-jones
-published: true
+published: false
 pliki: []
 tekst_pl: |-
   Potencjał Lennarda-Jonesa opisuje parę atomów dwiema liczbami: głębokością studni ε i rozmiarem σ. Blisko siebie atomy się odpychają, dalej przyciągają, a siła znika w minimum energii.

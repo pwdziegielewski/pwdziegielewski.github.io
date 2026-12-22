@@ -4,7 +4,7 @@ tytul_en: Integrating the equations of motion, thermostats
 kurs: metody-obliczeniowe
 kolejnosc: 2
 animacja: calkowanie
-published: true
+published: false
 pliki: []
 tekst_pl: |-
   Program nie zna dokładnego toru atomu, tylko liczy go krok po kroku. Zwykła metoda Eulera przy każdym kroku dodaje trochę energii i tor ucieka na zewnątrz.
