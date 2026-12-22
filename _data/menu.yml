@@ -1,0 +1,5 @@
+- { id: badania, pl: Badania, en: Research, url_pl: /badania/, url_en: /en/research/ }
+- { id: projekty, pl: Projekty, en: Projects, url_pl: /projekty/, url_en: /en/projects/ }
+- { id: publikacje, pl: Publikacje, en: Publications, url_pl: /publikacje/, url_en: /en/publications/ }
+- { id: dydaktyka, pl: Dydaktyka, en: Teaching, url_pl: /dydaktyka/, url_en: /en/teaching/ }
+- { id: o-mnie, pl: O mnie, en: About, url_pl: /o-mnie/, url_en: /en/about/ }

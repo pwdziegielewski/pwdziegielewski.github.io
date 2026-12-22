@@ -1,0 +1,372 @@
+# Konfiguracja panelu edycji app.pagescms.org
+media:
+- name: pliki
+  label: Materiały (PDF i inne)
+  input: pliki
+  output: /pliki
+  extensions:
+  - pdf
+  - ipynb
+  - py
+  - zip
+  - txt
+  - csv
+  - dat
+  - xlsx
+  - docx
+  - pptx
+  - in
+  - data
+- name: obrazy
+  label: Zdjęcia i rysunki
+  input: assets/img
+  output: /assets/img
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+  - svg
+  - gif
+settings:
+  content:
+    merge: true
+content:
+- name: tematy
+  label: 'Dydaktyka: tematy'
+  type: collection
+  path: _tematy
+  filename: '{primary}.md'
+  view:
+    primary: tytul_pl
+    fields:
+    - tytul_pl
+    - kolejnosc
+    - published
+    default:
+      sort: kolejnosc
+      order: asc
+  fields:
+  - name: tytul_pl
+    label: Tytuł (polski)
+    type: string
+    required: true
+  - name: tytul_en
+    label: Tytuł (angielski)
+    type: string
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+  - name: published
+    label: Widoczny na stronie
+    type: boolean
+    default: true
+    description: Wyłącz, żeby ukryć temat. Plik i tak widać w publicznym repozytorium.
+  - name: kurs
+    label: Przedmiot
+    type: reference
+    required: true
+    options:
+      collection: kursy
+      value: '{id}'
+      label: '{nazwa_pl}'
+      search: nazwa_pl
+  - name: kolejnosc
+    label: Kolejność na liście
+    type: number
+    default: 1
+  - name: tekst_pl
+    label: Tekst (polski)
+    type: text
+    description: 'Pusta linia zaczyna nowy akapit. Działa składnia Markdown: **pogrubienie**, [link](https://adres).'
+  - name: tekst_en
+    label: Tekst (angielski)
+    type: text
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+  - name: pliki
+    label: Pliki do pobrania
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{nazwa_pl}'
+    fields:
+    - name: nazwa_pl
+      label: Nazwa (polski)
+      type: string
+      required: true
+    - name: nazwa_en
+      label: Nazwa (angielski)
+      type: string
+    - name: plik
+      label: Plik
+      type: file
+      required: true
+      options:
+        media: pliki
+  - name: animacja
+    label: Interaktywny rysunek
+    type: select
+    options:
+      values:
+      - value: brak
+        label: Brak
+      - value: lennard-jones
+        label: Potencjał Lennarda-Jonesa
+      - value: calkowanie
+        label: Euler i Verlet
+      - value: rozklad-par
+        label: Funkcja rozkładu par
+- name: kursy
+  label: 'Dydaktyka: przedmioty'
+  type: file
+  path: _data/kursy.yml
+  list: true
+  fields:
+  - name: id
+    label: Skrót bez spacji i polskich liter
+    type: string
+    required: true
+    description: 'Na przykład: fizyka-1. Nie zmieniaj go później, bo łączy przedmiot z tematami.'
+  - name: nazwa_pl
+    label: Nazwa (polski)
+    type: string
+    required: true
+  - name: nazwa_en
+    label: Nazwa (angielski)
+    type: string
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+  - name: opis_pl
+    label: Opis (polski)
+    type: text
+    required: true
+  - name: opis_en
+    label: Opis (angielski)
+    type: text
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+- name: publikacje
+  label: Publikacje
+  type: file
+  path: _data/publikacje.yml
+  list: true
+  fields:
+  - name: rok
+    label: Rok
+    type: number
+    required: true
+  - name: tytul
+    label: Tytuł
+    type: string
+    required: true
+  - name: autorzy
+    label: Autorzy
+    type: string
+    required: true
+    description: Pierwsi autorzy po przecinku.
+  - name: pozostali
+    label: Liczba pozostałych autorów
+    type: number
+    default: 0
+  - name: czasopismo
+    label: Czasopismo, tom, numer
+    type: string
+    required: true
+  - name: link
+    label: Link (DOI lub arXiv)
+    type: string
+  - name: temat
+    label: Kategoria
+    type: select
+    required: true
+    options:
+      values: &id001
+      - value: topnienie
+        label: Ultraszybkie przemiany
+      - value: cisnienie
+        label: Wysokie ciśnienie
+      - value: sod
+        label: Przewodniki sodowe
+      - value: inne
+        label: Inne
+- name: archiwum
+  label: Projekty i archiwum
+  type: file
+  path: _data/archiwum.yml
+  list: true
+  fields:
+  - name: naglowek_pl
+    label: Nagłówek grupy (polski)
+    type: string
+    required: true
+  - name: naglowek_en
+    label: Nagłówek grupy (angielski)
+    type: string
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+  - name: wpisy
+    label: Wpisy
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{lata_pl} {tytul_pl}'
+    fields:
+    - name: lata_pl
+      label: Lata (polski)
+      type: string
+      description: 'Puste pole: wpis bez daty.'
+    - name: lata_en
+      label: Lata (angielski)
+      type: string
+    - name: tytul_pl
+      label: Tytuł (polski)
+      type: string
+      required: true
+    - name: tytul_en
+      label: Tytuł (angielski)
+      type: string
+      description: 'Puste pole: angielska strona pokaże wersję polską.'
+    - name: link
+      label: Link
+      type: string
+    - name: wyroznienie_pl
+      label: Wyróżnienie (polski)
+      type: string
+      description: 'Żółte zaznaczenie, na przykład: Kierownik projektu.'
+    - name: wyroznienie_en
+      label: Wyróżnienie (angielski)
+      type: string
+    - name: opis_pl
+      label: Opis (polski)
+      type: text
+    - name: opis_en
+      label: Opis (angielski)
+      type: text
+      description: 'Puste pole: angielska strona pokaże wersję polską.'
+- name: badania
+  label: Badania
+  type: file
+  path: _data/badania.yml
+  list: true
+  fields:
+  - name: id
+    label: Kategoria publikacji
+    type: select
+    required: true
+    options:
+      values: *id001
+  - name: grafika
+    label: Rysunek
+    type: image
+    options:
+      media: obrazy
+  - name: tytul_pl
+    label: Tytuł (polski)
+    type: string
+    required: true
+  - name: tytul_en
+    label: Tytuł (angielski)
+    type: string
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+  - name: opis_pl
+    label: Krótki opis (polski)
+    type: text
+    required: true
+  - name: opis_en
+    label: Krótki opis (angielski)
+    type: text
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+  - name: wiecej_pl
+    label: Dłuższy opis (polski)
+    type: text
+  - name: wiecej_en
+    label: Dłuższy opis (angielski)
+    type: text
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+- name: strona
+  label: 'Teksty: O mnie, wstęp, Po godzinach'
+  type: file
+  path: _data/strona.yml
+  fields:
+  - name: email
+    label: E-mail
+    type: string
+    required: true
+  - name: google_scholar
+    label: Link do Google Scholar
+    type: string
+  - name: repozytorium_pw
+    label: Link do Repozytorium PW
+    type: string
+  - name: zdjecie
+    label: Zdjęcie
+    type: image
+    options:
+      media: obrazy
+  - name: wstep_pl
+    label: Wstęp na stronie głównej (polski)
+    type: text
+    required: true
+  - name: wstep_en
+    label: Wstęp na stronie głównej (angielski)
+    type: text
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+  - name: o_mnie_pl
+    label: O mnie (polski)
+    type: text
+    required: true
+  - name: o_mnie_en
+    label: O mnie (angielski)
+    type: text
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+  - name: dydaktyka_info_pl
+    label: Informacje dla studentów (polski)
+    type: text
+  - name: dydaktyka_info_en
+    label: Informacje dla studentów (angielski)
+    type: text
+    description: 'Puste pole: angielska strona pokaże wersję polską.'
+  - name: po_godzinach
+    label: Po godzinach
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{tytul_pl}'
+    fields:
+    - name: tytul_pl
+      label: Tytuł (polski)
+      type: string
+      required: true
+    - name: tytul_en
+      label: Tytuł (angielski)
+      type: string
+      description: 'Puste pole: angielska strona pokaże wersję polską.'
+    - name: opis_pl
+      label: Opis (polski)
+      type: text
+      required: true
+    - name: opis_en
+      label: Opis (angielski)
+      type: text
+      description: 'Puste pole: angielska strona pokaże wersję polską.'
+- name: cytaty
+  label: Cytaty i motta
+  type: file
+  path: _data/cytaty.yml
+  list: true
+  fields:
+  - name: lacina
+    label: Oryginał po łacinie
+    type: string
+  - name: tekst_pl
+    label: Tekst (polski)
+    type: text
+    required: true
+  - name: tekst_en
+    label: Tekst (angielski)
+    type: text
+    required: true
+  - name: zrodlo_pl
+    label: Źródło (polski)
+    type: string
+  - name: zrodlo_en
+    label: Źródło (angielski)
+    type: string

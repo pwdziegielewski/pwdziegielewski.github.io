@@ -1,0 +1,6 @@
+{%- assign L = page.lang -%}{%- assign kh = "naglowek_" | append: L -%}{%- assign kl = "lata_" | append: L -%}{%- assign kt = "tytul_" | append: L -%}{%- assign ko = "opis_" | append: L -%}{%- assign kw = "wyroznienie_" | append: L -%}
+<div class="band"><div class="in"><h1>{{ page.title }}</h1><div id="arch">
+{% for g in site.data.archiwum %}<section><h2>{{ g[kh] | default: g.naglowek_pl }}</h2><ul class="l">
+{% for w in g.wpisy %}{% assign lata = w[kl] | default: w.lata_pl %}{% assign wyr = w[kw] | default: w.wyroznienie_pl %}{% assign op = w[ko] | default: w.opis_pl %}<li{% if lata == nil or lata == "" %} class="no"{% endif %}>{% unless lata == nil or lata == "" %}<b>{{ lata }}</b>{% endunless %}<div><h3>{% if w.link and w.link != "" %}<a href="{{ w.link }}">{{ w[kt] | default: w.tytul_pl }}</a>{% else %}{{ w[kt] | default: w.tytul_pl }}{% endif %}</h3><small>{% if wyr and wyr != "" %}<mark>{{ wyr }}</mark> {% endif %}{{ op }}</small></div></li>
+{% endfor %}</ul></section>
+{% endfor %}</div></div></div>

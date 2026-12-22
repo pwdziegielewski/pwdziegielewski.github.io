@@ -1,0 +1,7 @@
+{%- assign en = false -%}{%- if page.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+{%- assign L = page.lang -%}{%- assign s = site.data.strona -%}{%- assign kn = "nazwa_" | append: L -%}{%- assign ko = "opis_" | append: L -%}{%- assign kt = "tytul_" | append: L -%}{%- assign ki = "dydaktyka_info_" | append: L -%}
+<div class="band"><div class="in"><h1>{{ page.title }}</h1><div class="g2"><div>
+{% for c in site.data.kursy %}<section class="kurs"><h2>{{ c[kn] | default: c.nazwa_pl }}</h2><p>{{ c[ko] | default: c.opis_pl }}</p>
+<ul class="l">{% assign tematy = site.tematy | where: "kurs", c.id | sort: "kolejnosc" %}{% for t in tematy %}{% assign slug = t.path | split: "/" | last | replace: ".md", "" %}
+<li><b>{% if en %}Topic{% else %}Temat{% endif %} {{ forloop.index }}</b><div><h3><a href="{% if en %}{{ '/en/teaching/' | append: slug | append: '/' | relative_url }}{% else %}{{ '/dydaktyka/' | append: slug | append: '/' | relative_url }}{% endif %}">{{ t[kt] | default: t.tytul_pl }}</a></h3></div></li>{% endfor %}</ul></section>
+{% endfor %}</div><div class="info">{{ s[ki] | default: s.dydaktyka_info_pl | markdownify }}</div></div></div></div>

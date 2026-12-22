@@ -1,0 +1,2 @@
+{%- assign p = include.p -%}
+<li data-temat="{{ p.temat }}"><b>{{ p.rok }}</b><div>{% if p.link and p.link != "" %}<a href="{{ p.link }}">{{ p.tytul }}</a>{% else %}<strong>{{ p.tytul }}</strong>{% endif %}<small>{{ p.autorzy }}{% if p.pozostali and p.pozostali > 0 %} {% if include.lang == "en" %}and {{ p.pozostali }} other{% if p.pozostali > 1 %}s{% endif %}{% else %}i {{ p.pozostali }} {% if p.pozostali == 1 %}inna osoba{% else %}innych{% endif %}{% endif %}{% endif %}. {{ p.czasopismo }}</small></div></li>

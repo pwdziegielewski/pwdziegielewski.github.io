@@ -1,0 +1,7 @@
+{%- assign L = page.lang -%}{%- assign kt = "tytul_" | append: L -%}{%- assign ko = "opis_" | append: L -%}{%- assign kd = "wiecej_" | append: L -%}
+{%- assign pubs = site.data.publikacje | sort: "rok" | reverse -%}
+<div class="band"><div class="in"><h1>{{ page.title }}</h1><div>
+{% for b in site.data.badania %}<div class="g2 temat"><div><h2>{{ b[kt] | default: b.tytul_pl }}</h2><p>{{ b[ko] | default: b.opis_pl }}</p>{{ b[kd] | default: b.wiecej_pl | markdownify }}
+{% assign moje = pubs | where: "temat", b.id %}{% if moje.size > 0 %}<ul class="l">{% for p in moje limit: 3 %}{% include publikacja.html p=p lang=L %}{% endfor %}</ul>{% endif %}</div>
+<div>{% if b.grafika %}<img class="t" src="{{ b.grafika | relative_url }}" alt="">{% endif %}</div></div>
+{% endfor %}</div></div></div>

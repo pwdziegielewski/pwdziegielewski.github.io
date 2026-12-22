@@ -1,0 +1,5 @@
+{%- assign L = page.lang -%}{%- assign pubs = site.data.publikacje | sort: "rok" | reverse -%}
+<div class="band"><div class="in"><h1>{{ page.title }}</h1>
+<div class="fl" id="filtr" hidden>{% if L == "en" %}<button class="f" data-k="" aria-pressed="true">All</button><button class="f" data-k="topnienie" aria-pressed="false">Ultrafast processes</button><button class="f" data-k="cisnienie" aria-pressed="false">High pressure</button><button class="f" data-k="sod" aria-pressed="false">Sodium-ion conductors</button><button class="f" data-k="inne" aria-pressed="false">Other</button>{% else %}<button class="f" data-k="" aria-pressed="true">Wszystkie</button><button class="f" data-k="topnienie" aria-pressed="false">Ultraszybkie przemiany</button><button class="f" data-k="cisnienie" aria-pressed="false">Wysokie ciśnienie</button><button class="f" data-k="sod" aria-pressed="false">Przewodniki sodowe</button><button class="f" data-k="inne" aria-pressed="false">Inne</button>{% endif %}</div>
+<ul class="l" id="pubs">{% for p in pubs %}{% include publikacja.html p=p lang=L %}
+{% endfor %}</ul></div></div>

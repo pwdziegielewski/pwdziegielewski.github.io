@@ -1,0 +1,15 @@
+---
+layout: strona
+---
+{%- assign en = false -%}{%- if page.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+{%- assign t = page.temat -%}{%- assign kx = "tekst_" | append: page.lang -%}{%- assign kt = "tytul_" | append: page.lang -%}{%- assign kn = "nazwa_" | append: page.lang -%}
+{%- assign baza = "/dydaktyka/" -%}{%- if en -%}{%- assign baza = "/en/teaching/" -%}{%- endif -%}
+{%- assign anim = false -%}{%- if t.animacja and t.animacja != "" and t.animacja != "brak" -%}{%- assign anim = true -%}{%- endif -%}
+<div class="hero"><div class="band"><div class="in jeden"><p><a href="{{ baza | relative_url }}">{% if en %}Back to course materials{% else %}Wróć do materiałów z zajęć{% endif %}</a></p><h1 id="lt">{{ page.title }}</h1>{% if anim %}<svg id="fig" data-animacja="{{ t.animacja }}" role="img" aria-labelledby="lt"></svg>{% endif %}</div></div>
+{% if anim %}<div class="ctl"><div class="in"><label for="lr"><span id="lsl"></span> <input type="range" id="lr"></label><div id="lb" class="sw" role="group" aria-label="{% if en %}Structure{% else %}Struktura{% endif %}" hidden></div></div></div>{% endif %}</div>
+<div class="band"><div class="in g2"><div class="tekst">{{ t[kx] | default: t.tekst_pl | markdownify }}
+{% if t.pliki and t.pliki.size > 0 %}<h2>{% if en %}Files{% else %}Pliki{% endif %}</h2><ul class="l">
+{% for f in t.pliki %}{% assign n = f.nazwa_pl %}{% if en and f.nazwa_en and f.nazwa_en != "" %}{% assign n = f.nazwa_en %}{% endif %}<li><b>{{ f.plik | split: "." | last | upcase }}</b><div><a href="{{ f.plik | relative_url }}">{{ n }}</a></div></li>
+{% endfor %}</ul>{% endif %}</div>
+<div>{% assign inne = site.tematy | where: "kurs", t.kurs | sort: "kolejnosc" %}{% if inne.size > 1 %}<h2>{% if en %}Other topics{% else %}Pozostałe tematy{% endif %}</h2>
+{% for i in inne %}{% assign slug = i.path | split: "/" | last | replace: ".md", "" %}{% if slug != page.slug %}<p><a href="{{ baza | append: slug | append: '/' | relative_url }}">{{ i[kt] | default: i.tytul_pl }}</a></p>{% endif %}{% endfor %}{% endif %}</div></div></div>

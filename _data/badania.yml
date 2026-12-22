@@ -1,0 +1,18 @@
+- id: topnienie
+  grafika: /assets/img/topnienie.svg
+  tytul_pl: Topnienie i krzepnięcie w ultrakrótkim czasie
+  tytul_en: Melting and freezing on ultrashort timescales
+  opis_pl: Impuls lasera topi cienką warstwę palladu, a rozpraszanie rentgenowskie i symulacje pokazują, jak znika i odtwarza się porządek kryształu.
+  opis_en: A laser pulse melts a thin palladium film. X-ray scattering and simulations show how crystal order disappears and returns.
+- id: cisnienie
+  grafika: /assets/img/cisnienie.svg
+  tytul_pl: Metale pod wysokim ciśnieniem
+  tytul_en: Metals under high pressure
+  opis_pl: Jak ściskanie przebudowuje otoczenie atomów w szkłach metalicznych, między innymi Zr-Cu, Ni-Zr i Ce-Al.
+  opis_en: How compression rebuilds the surroundings of atoms in metallic glasses such as Zr-Cu, Ni-Zr and Ce-Al.
+- id: sod
+  grafika: /assets/img/sod.svg
+  tytul_pl: Sodowe przewodniki jonowe
+  tytul_en: Sodium-ion conductors
+  opis_pl: Zjawiska transportu jonów i poszukiwanie elektrolitów stałych na bazie sodu.
+  opis_en: Ion transport and the search for sodium-based solid electrolytes.

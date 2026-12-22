@@ -1,0 +1,37 @@
+email: przemyslaw.dziegielewski@pw.edu.pl
+google_scholar: https://scholar.google.com/citations?user=qc6CJjYAAAAJ
+repozytorium_pw: https://repo.pw.edu.pl/info/author/WUT27eeef62f174402889a92ce2a79b515c/Profil+osoby+%E2%80%93+Przemys%C5%82aw+Dzi%C4%99gielewski+%E2%80%93+Politechnika+Warszawska
+zdjecie: /assets/img/zdjecie.jpg
+wstep_pl: Jestem fizykiem na Wydziale Fizyki Politechniki Warszawskiej. Badam metale i szkła metaliczne za pomocą dynamiki molekularnej i promieniowania rentgenowskiego.
+wstep_en: I am a physicist at the Faculty of Physics, Warsaw University of Technology. I study metals and metallic glasses with molecular dynamics and X-rays.
+o_mnie_pl: |-
+  Pracuję na Wydziale Fizyki Politechniki Warszawskiej. Zajmuję się strukturą atomową metali i szkieł metalicznych: pod wysokim ciśnieniem oraz w czasie ultraszybkiego topnienia i krystalizacji. Łączę symulacje dynamiki molekularnej i metody ab initio z eksperymentami rentgenowskimi, takimi jak EXAFS i dyfrakcja.
+
+  W modelowaniu ciał stałych wykorzystuję uczenie maszynowe i uczone maszynowo potencjały międzyatomowe (MLIP). Zajmuję się także zjawiskami transportu w przewodnikach jonów sodu.
+
+  Narzędzia: LAMMPS i DL_POLY, VASP, FHI-aims i Quantum ESPRESSO, FEFF i FDMNES, Python.
+o_mnie_en: |-
+  I work at the Faculty of Physics, Warsaw University of Technology, on the atomic structure of metals and metallic glasses: under high pressure and during ultrafast melting and crystallisation. I combine molecular dynamics and ab initio methods with X-ray experiments such as EXAFS and diffraction.
+
+  I use machine learning and machine-learned interatomic potentials (MLIPs) to model solids. I also study transport phenomena in sodium-ion conductors.
+
+  Tools: LAMMPS and DL_POLY, VASP, FHI-aims and Quantum ESPRESSO, FEFF and FDMNES, Python.
+dydaktyka_info_pl: Prowadziłem zajęcia na Crosscarpatian Synchrotron School w SOLARIS w Krakowie w 2024 i 2026.
+dydaktyka_info_en: I taught at the Crosscarpatian Synchrotron School at SOLARIS in Kraków in 2024 and 2026.
+po_godzinach:
+- tytul_pl: Muzyka
+  tytul_en: Music
+  opis_pl: Gram na pianinie, flecie poprzecznym i organach. Głównie klasykę, ale nie tylko.
+  opis_en: I play the piano, the transverse flute and the organ. Mostly classical music, but not only.
+- tytul_pl: Książki
+  tytul_en: Books
+  opis_pl: Czytam fantastykę. Jestem potterheadem i wielkim miłośnikiem wiedźmińskiego uniwersum.
+  opis_en: I read fantasy. I am a Potterhead and a great fan of the Witcher universe.
+- tytul_pl: Wideo, sieci i klaster
+  tytul_en: Video, networks and a cluster
+  opis_pl: Montuję wideo, zajmuję się rozwiązaniami sieciowymi i administruję klastrem obliczeniowym.
+  opis_en: I edit video, work on network setups and administer a computing cluster.
+- tytul_pl: Brydż i rower
+  tytul_en: Bridge and cycling
+  opis_pl: Grywam w brydża i jeżdżę na rowerze.
+  opis_en: I play bridge and ride a bike.

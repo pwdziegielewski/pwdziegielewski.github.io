@@ -1,0 +1,19 @@
+{%- assign en = false -%}{%- if page.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+{%- assign s = site.data.strona -%}{%- assign L = page.lang -%}
+{%- assign kt = "tytul_" | append: L -%}{%- assign ko = "opis_" | append: L -%}{%- assign kw = "wstep_" | append: L -%}{%- assign kn = "nazwa_" | append: L -%}
+{%- assign q = site.data.cytaty[0] -%}
+<div class="hero"><div class="top"><div class="in">
+<blockquote id="cytat">{% if en %}<p{% if q.lacina != "" %} lang="la"{% endif %}>{{ q.lacina | default: q.tekst_en }}</p><footer>{{ q.zrodlo_en }}</footer>{% else %}<p>{{ q.tekst_pl }}</p><footer>{{ q.zrodlo_pl }}</footer>{% endif %}</blockquote>
+<div><h1>{% if en %}Przemysław Dzięgielewski, PhD{% else %}dr Przemysław Dzięgielewski{% endif %}</h1><p>{{ s[kw] | default: s.wstep_pl }}</p></div></div></div>
+<canvas id="md" role="img"></canvas>
+<div class="ctl"><div class="in"><button id="pulse">{% if en %}Laser pulse{% else %}Impuls lasera{% endif %}</button><label for="temp"><span>{% if en %}Temperature{% else %}Temperatura{% endif %}</span> <input type="range" id="temp"><output id="tv" for="temp"></output></label><div id="str" class="sw" role="group" aria-label="{% if en %}Structure{% else %}Struktura{% endif %}"></div><p id="cap"></p></div></div></div>
+<script type="application/json" id="cytaty">{{ site.data.cytaty | jsonify | replace: "</", "<\/" }}</script>
+<div class="band"><div class="in"><h2>{% if en %}What I work on{% else %}Nad czym pracuję{% endif %}</h2><div class="g3">
+{% for b in site.data.badania %}<div>{% if b.grafika %}<img class="t" src="{{ b.grafika | relative_url }}" alt="">{% endif %}<h3>{{ b[kt] | default: b.tytul_pl }}</h3><p>{{ b[ko] | default: b.opis_pl }}</p></div>
+{% endfor %}</div></div></div>
+<div class="band soft"><div class="in g2"><div><h2>{% if en %}Latest publications{% else %}Najnowsze publikacje{% endif %}</h2><ul class="l">
+{% assign pubs = site.data.publikacje | sort: "rok" | reverse %}{% for p in pubs limit: 3 %}{% include publikacja.html p=p lang=L %}
+{% endfor %}</ul><p class="wiecej"><a href="{% if en %}{{ '/en/publications/' | relative_url }}{% else %}{{ '/publikacje/' | relative_url }}{% endif %}">{% if en %}All publications{% else %}Wszystkie publikacje{% endif %}</a></p></div>
+<div><h2>{% if en %}For students{% else %}Dla studentów{% endif %}</h2>
+{% for c in site.data.kursy %}<h3>{{ c[kn] | default: c.nazwa_pl }}</h3><p>{{ c[ko] | default: c.opis_pl }}</p>{% endfor %}
+<p><a href="{% if en %}{{ '/en/teaching/' | relative_url }}{% else %}{{ '/dydaktyka/' | relative_url }}{% endif %}">{% if en %}Course materials{% else %}Materiały do zajęć{% endif %}</a></p></div></div></div>

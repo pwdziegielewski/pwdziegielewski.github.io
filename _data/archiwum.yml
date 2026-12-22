@@ -1,0 +1,215 @@
+- naglowek_pl: Projekty i granty
+  naglowek_en: Projects and grants
+  wpisy:
+  - lata_pl: '2026'
+    lata_en: '2026'
+    tytul_pl: 'Strojenie koła zębatego: podstawienia kationowe i anionowe jako precyzyjne narzędzia kontroli mechanizmu paddle-wheel w sodowych stałych elektrolitach chlorkowych'
+    tytul_en: 'Tuning the cogwheel: cationic and anionic substitutions as precise tools for controlling the paddle-wheel mechanism in sodium chloride solid electrolytes'
+    opis_pl: 'NCN OPUS 31, wykonawca. Kierownik: dr inż. Marcin Kryński. Grant przyznany w grudniu 2026.'
+    opis_en: 'NCN OPUS 31, team member. PI: Dr Marcin Kryński. Awarded in December 2026.'
+  - lata_pl: 2022–2026
+    lata_en: 2022–2026
+    tytul_pl: Ultrafast melting and crystallization of metals
+    tytul_en: Ultrafast melting and crystallization of metals
+    opis_pl: 'NCN OPUS, wykonawca. Kierownik: prof. Jerzy Antonowicz. Pomiary na instrumencie FXE w European XFEL, analiza XRD, dynamika molekularna.'
+    opis_en: 'NCN OPUS, team member. PI: Prof. Jerzy Antonowicz. Measurements at the FXE instrument of European XFEL, XRD analysis, molecular dynamics.'
+  - lata_pl: '2024'
+    lata_en: '2024'
+    tytul_pl: New approach to computer modelling of processes at solid electrolyte interfaces
+    tytul_en: New approach to computer modelling of processes at solid electrolyte interfaces
+    opis_pl: 'LAB-TECH of Excellence, wykonawca. Kierownik: dr inż. Marcin Kryński. Dynamika molekularna, DFT i potencjały uczone maszynowo.'
+    opis_en: 'LAB-TECH of Excellence, team member. PI: Dr Marcin Kryński. Molecular dynamics, DFT and machine-learned potentials.'
+  - lata_pl: '2023'
+    lata_en: '2023'
+    tytul_pl: Electronic structure of Zr-based metallic glasses under high pressure
+    tytul_en: Electronic structure of Zr-based metallic glasses under high pressure
+    wyroznienie_pl: Kierownik projektu
+    wyroznienie_en: Principal investigator
+    opis_pl: NCN MINIATURA. Współpraca z University of Bristol.
+    opis_en: NCN MINIATURA. With the University of Bristol.
+- naglowek_pl: Staże, szkoły i wyjazdy badawcze
+  naglowek_en: Research stays, schools and visits
+  wpisy:
+  - lata_pl: '2026'
+    lata_en: '2026'
+    tytul_pl: CFEL, Hamburg
+    tytul_en: CFEL, Hamburg
+    opis_pl: Niemcy, staż w grupie prof. Beaty Ziaji-Motyki
+    opis_en: Germany, stay in the group of Prof. Beata Ziaja-Motyka
+  - lata_pl: 2024, 2025
+    lata_en: 2024, 2025
+    tytul_pl: University of Bristol
+    tytul_en: University of Bristol
+    opis_pl: Wielka Brytania, grupa dr. Olivera Lorda
+    opis_en: United Kingdom, group of Dr Oliver Lord
+  - lata_pl: '2025'
+    lata_en: '2025'
+    tytul_pl: Extreme Matter Summer School
+    tytul_en: Extreme Matter Summer School
+    link: https://indico.mathrice.fr/event/654/overview
+    opis_pl: Banyuls-sur-Mer, Francja, 1–5 września
+    opis_en: Banyuls-sur-Mer, France, 1–5 September
+  - lata_pl: '2024'
+    lata_en: '2024'
+    tytul_pl: Queen Mary University of London
+    tytul_en: Queen Mary University of London
+    opis_pl: Wielka Brytania, szkolenie DL_POLY
+    opis_en: United Kingdom, DL_POLY training
+  - lata_pl: '2023'
+    lata_en: '2023'
+    tytul_pl: Ruhr-Universität Bochum
+    tytul_en: Ruhr-Universität Bochum
+    opis_pl: Niemcy, grupa prof. Jörga Behlera
+    opis_en: Germany, group of Prof. Jörg Behler
+  - lata_pl: '2020'
+    lata_en: '2020'
+    tytul_pl: University of Ioannina
+    tytul_en: University of Ioannina
+    opis_pl: Grecja, grupa prof. Georgiosa Evangelakisa
+    opis_en: Greece, group of Prof. Georgios Evangelakis
+- naglowek_pl: Eksperymenty na synchrotronach i laserach XFEL
+  naglowek_en: Synchrotron and XFEL experiments
+  wpisy:
+  - lata_pl: ''
+    lata_en: ''
+    tytul_pl: European XFEL, FXE
+    tytul_en: European XFEL, FXE
+    opis_pl: Niemcy, pump-probe
+    opis_en: Germany, pump-probe
+  - lata_pl: ''
+    lata_en: ''
+    tytul_pl: FERMI, Elettra
+    tytul_en: FERMI, Elettra
+    opis_pl: Włochy, pump-probe
+    opis_en: Italy, pump-probe
+  - lata_pl: ''
+    lata_en: ''
+    tytul_pl: ESRF, BM23, ID24
+    tytul_en: ESRF, BM23, ID24
+    opis_pl: Francja, XAFS i fale uderzeniowe pod wysokim ciśnieniem
+    opis_en: France, XAFS and high-pressure shock waves
+  - lata_pl: ''
+    lata_en: ''
+    tytul_pl: PETRA III, P07, P65
+    tytul_en: PETRA III, P07, P65
+    opis_pl: Niemcy, XAFS i wysokoenergetyczna dyfrakcja
+    opis_en: Germany, XAFS and high-energy XRD
+  - lata_pl: ''
+    lata_en: ''
+    tytul_pl: Diamond Light Source, I15, I18
+    tytul_en: Diamond Light Source, I15, I18
+    opis_pl: Wielka Brytania, eksperymenty wysokociśnieniowe
+    opis_en: United Kingdom, high-pressure experiments
+  - lata_pl: ''
+    lata_en: ''
+    tytul_pl: SOLARIS, ASTRA
+    tytul_en: SOLARIS, ASTRA
+    opis_pl: Polska, pomiary XAFS
+    opis_en: Poland, XAFS measurements
+- naglowek_pl: Prowadzenie szkół synchrotronowych
+  naglowek_en: Teaching at synchrotron schools
+  wpisy:
+  - lata_pl: '2026'
+    lata_en: '2026'
+    tytul_pl: Crosscarpatian Synchrotron School
+    tytul_en: Crosscarpatian Synchrotron School
+    link: https://indico.solaris.edu.pl/event/29/
+    opis_pl: SOLARIS, Kraków, 16–19 września
+    opis_en: SOLARIS, Kraków, 16–19 September
+  - lata_pl: '2024'
+    lata_en: '2024'
+    tytul_pl: Crosscarpatian Synchrotron School
+    tytul_en: Crosscarpatian Synchrotron School
+    link: https://indico.solaris.edu.pl/event/11/
+    opis_pl: SOLARIS, Kraków, 10–14 czerwca
+    opis_en: SOLARIS, Kraków, 10–14 June
+- naglowek_pl: Członkostwo
+  naglowek_en: Memberships
+  wpisy:
+  - lata_pl: 2026–2027
+    lata_en: 2026–2027
+    tytul_pl: Rada Młodych Uczonych PW
+    tytul_en: Council of Young Researchers, WUT
+    opis_pl: Członek, od 2027 sekretarz w prezydium
+    opis_en: Member, secretary on the presidium from 2027
+  - lata_pl: od 2025
+    lata_en: since 2025
+    tytul_pl: Deutsche Physikalische Gesellschaft
+    tytul_en: Deutsche Physikalische Gesellschaft
+    opis_pl: Niemieckie Towarzystwo Fizyczne (DPG)
+    opis_en: German Physical Society (DPG)
+  - lata_pl: od 2024
+    lata_en: since 2024
+    tytul_pl: Polskie Towarzystwo Promieniowania Synchrotronowego
+    tytul_en: Polish Synchrotron Radiation Society
+    opis_pl: PTPS
+    opis_en: PSRS
+- naglowek_pl: Konferencje i wystąpienia
+  naglowek_en: Conferences and talks
+  wpisy:
+  - lata_pl: '2025'
+    lata_en: '2025'
+    tytul_pl: LEAPS meets Advanced Material for Energy
+    tytul_en: LEAPS meets Advanced Material for Energy
+    opis_pl: Plakat
+    opis_en: Poster
+  - lata_pl: 2023–2025
+    lata_en: 2023–2025
+    tytul_pl: European XFEL and DESY Photon Science Users’ Meeting
+    tytul_en: European XFEL and DESY Photon Science Users’ Meeting
+    link: https://www.xfel.eu/users/user_events/users__meetings/2026_users__meeting/index_eng.html
+    opis_pl: Plakaty, Hamburg i Schenefeld
+    opis_en: Posters, Hamburg and Schenefeld
+  - lata_pl: '2024'
+    lata_en: '2024'
+    tytul_pl: XFEL Applications in Material Sciences
+    tytul_en: XFEL Applications in Material Sciences
+    link: https://cd-xfel.ifpan.edu.pl/warsztaty-xfel-applications-in-material-sciences-5-6-12-2024-warszawa/
+    opis_pl: Referat, Instytut Fizyki PAN, Warszawa
+    opis_en: Talk, Institute of Physics PAS, Warsaw
+  - lata_pl: '2024'
+    lata_en: '2024'
+    tytul_pl: Joint Meeting of PSRS Members and SOLARIS Centre Users
+    tytul_en: Joint Meeting of PSRS Members and SOLARIS Centre Users
+    link: https://indico.solaris.edu.pl/event/16/
+    opis_pl: Plakat, Kraków
+    opis_en: Poster, Kraków
+  - lata_pl: '2023'
+    lata_en: '2023'
+    tytul_pl: ISMANAM
+    tytul_en: ISMANAM
+    opis_pl: Referat
+    opis_en: Talk
+  - lata_pl: '2021'
+    lata_en: '2021'
+    tytul_pl: Global XAS Journal Club
+    tytul_en: Global XAS Journal Club
+    opis_pl: Referat
+    opis_en: Talk
+  - lata_pl: 2019, 2021
+    lata_en: 2019, 2021
+    tytul_pl: EUROMAT
+    tytul_en: EUROMAT
+    opis_pl: Plakaty
+    opis_en: Posters
+- naglowek_pl: Wykształcenie i praca
+  naglowek_en: Education and employment
+  wpisy:
+  - lata_pl: od 2022
+    lata_en: since 2022
+    tytul_pl: Adiunkt, Wydział Fizyki PW
+    tytul_en: Assistant Professor, Faculty of Physics, WUT
+    opis_pl: ''
+    opis_en: ''
+  - lata_pl: '2021'
+    lata_en: '2021'
+    tytul_pl: Doktorat, fizyka ciała stałego
+    tytul_en: PhD, solid state physics
+    opis_pl: Zr-Cu metallic glasses under high-pressure conditions
+    opis_en: Zr-Cu metallic glasses under high-pressure conditions
+  - lata_pl: '2015'
+    lata_en: '2015'
+    tytul_pl: Magisterium, fizyka techniczna
+    tytul_en: MSc, technical physics
+    opis_pl: Atomic structure of Ce-Al amorphous alloy in high-pressure conditions assessed by EXAFS method
+    opis_en: Atomic structure of Ce-Al amorphous alloy in high-pressure conditions assessed by EXAFS method

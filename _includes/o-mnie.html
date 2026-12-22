@@ -1,0 +1,8 @@
+{%- assign en = false -%}{%- if page.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+{%- assign L = page.lang -%}{%- assign s = site.data.strona -%}{%- assign ka = "o_mnie_" | append: L -%}{%- assign kt = "tytul_" | append: L -%}{%- assign ko = "opis_" | append: L -%}
+<div class="band"><div class="in"><h1>{{ page.title }}</h1><div class="g2"><div>{{ s[ka] | default: s.o_mnie_pl | markdownify }}
+<h3 class="odstep">{% if en %}Profiles{% else %}Profile naukowe{% endif %}</h3><p><a href="{{ s.google_scholar }}">Google Scholar</a><br><a href="{{ s.repozytorium_pw }}">{% if en %}WUT Repository{% else %}Repozytorium PW{% endif %}</a></p></div>
+<div>{% if s.zdjecie and s.zdjecie != "" %}<img class="foto" src="{{ s.zdjecie | relative_url }}" alt="Przemysław Dzięgielewski">{% endif %}</div></div></div></div>
+<div class="band soft"><div class="in"><div class="g2 fale"><h2>{% if en %}After hours{% else %}Po godzinach{% endif %}</h2><svg viewBox="0 0 300 150" aria-hidden="true"><g fill="none" stroke="var(--link)" stroke-width="2"><path d="M0 75Q75-45 150 75T300 75"/><path d="M0 75Q37 5 75 75T150 75T225 75T300 75" opacity=".6"/><path d="M0 75Q25 35 50 75T100 75T150 75T200 75T250 75T300 75" stroke="#2fb59b"/></g></svg></div><div class="hob">
+{% for h in s.po_godzinach %}<div><h3>{{ h[kt] | default: h.tytul_pl }}</h3><p>{{ h[ko] | default: h.opis_pl }}</p></div>
+{% endfor %}</div></div></div>

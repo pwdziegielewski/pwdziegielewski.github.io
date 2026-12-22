@@ -1,0 +1,32 @@
+{%- assign en = false -%}{%- if page.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+{%- assign s = site.data.strona -%}
+{%- assign k = "wstep_" | append: page.lang -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.menu == "start" %}Przemysław Dzięgielewski{% else %}{{ page.title | escape }} | Przemysław Dzięgielewski{% endif %}</title>
+<meta name="description" content="{{ s[k] | default: s.wstep_pl | strip | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if page.inny_jezyk %}<link rel="alternate" hreflang="{% if en %}pl{% else %}en{% endif %}" href="{{ page.inny_jezyk | absolute_url }}">
+<link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}">{% endif %}
+<link rel="icon" href="{{ '/assets/img/ikona.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/archivo-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/strona.css' | relative_url }}">
+</head>
+<body>
+<header><div class="in"><b><a href="{% if en %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">Przemysław Dzięgielewski</a></b>
+<nav aria-label="Menu">
+{%- for m in site.data.menu -%}{%- assign u = "url_" | append: page.lang -%}
+<a href="{{ m[u] | relative_url }}"{% if page.menu == m.id %} aria-current="page"{% endif %}>{{ m[page.lang] }}</a>
+{%- endfor -%}
+<a class="jez" href="{{ page.inny_jezyk | default: '/' | relative_url }}" lang="{% if en %}pl{% else %}en{% endif %}">{% if en %}Polski{% else %}English{% endif %}</a></nav></div></header>
+<main>
+{{ content }}
+</main>
+<footer><div class="in"><span>{% if en %}Faculty of Physics, Warsaw University of Technology{% else %}Wydział Fizyki, Politechnika Warszawska{% endif %}</span><a href="mailto:{{ s.email }}">{{ s.email }}</a><a href="{{ s.google_scholar }}">Google Scholar</a><a href="{{ s.repozytorium_pw }}">{% if en %}WUT Repository{% else %}Repozytorium PW{% endif %}</a></div></footer>
+{% for j in page.skrypty %}<script src="{{ '/assets/js/' | append: j | relative_url }}"></script>
+{% endfor %}<script src="{{ '/assets/js/strona.js' | relative_url }}"></script>
+</body>
+</html>
